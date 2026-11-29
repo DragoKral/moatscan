@@ -396,9 +396,10 @@ def valuation(d: pd.DataFrame, shares_out: float | None, price: float | None, cf
     rps10 = d["rev_ps"].dropna().tail(11)
     slides = [rps10.iloc[i + 3] / rps10.iloc[i] - 1 for i in range(len(rps10) - 3) if rps10.iloc[i] > 0]
     cut = min(min(slides), 0.0) if slides else 0.0
-    if override is not None:
-        cut = -abs(float(override))
+    # the 60% cap applies to the automatic cut only; a researched override is honored (up to 90%)
     cut = max(cut, -v.get("bad_case_max_cut", 0.6))
+    if override is not None:
+        cut = -min(abs(float(override)), 0.9)
     decline = -v.get("bad_case_decline", 0.03)
     iv_bad = (dcf_value(base * (1 + cut), decline, v["years"], 0.0, r) + net_cash) / shares_out
     out.update(iv_bad=max(iv_bad, 0.0), bad_case_cut=cut)

@@ -163,14 +163,15 @@ valuation:
   max_growth: 0.12
   margin_of_safety: 0.30     # buy only at >= 30% below intrinsic value
   bad_case_decline: 0.03     # bad case: after a hit as big as its worst 3-year stretch, earnings slip 3%/yr...
-  bad_case_max_cut: 0.60     # ...with the hit capped at 60%
+  bad_case_max_cut: 0.60     # ...with the automatic hit capped at 60% (researched bad_case cuts below may go deeper)
 
 # Hand-set bad-case earnings cut for known cliffs the filings can't see (researched; revisit yearly).
 bad_case:
   INVA: 0.50   # GSK inhaler royalties (~half of revenue) expected to fade around 2031
-  SHOE: 0.50   # profits roughly halved in 2026 under an interim CEO (sales history hides it)
+  SHOE: 0.75   # 2026 adjusted EPS guided to $0.20-0.28 (third cut, Nov 24) vs ~$2 in 2025; rebanner strategy being reversed
+  HRB: 0.25    # AI tax tools and DIY software could squeeze paid in-office tax prep (Goldman bear case); sales history can't show it
   HGBL: 0.45   # profits fell ~75% from 2022 to 2025 on steady sales; lending arm wound down with ~$18M write-offs in 2026
-  IMXI: 0.60   # profits fell ~75% since 2024 (H1 2026 $4.7M vs $18.8M) as retail remittances shrink; WU deal may lapse Nov 10 2026
+  IMXI: 0.60   # profits fell ~75% since 2024 (H1 2026 $4.7M vs $18.8M) as retail remittances shrink; WU walked away Nov 10 2026, Intermex sued Nov 24
   WU: 0.40     # retail money transfer in structural decline (Q3 2026 operating income -35%, North America retail -7%)
   SLVM: 0.35   # uncoated office paper is a shrinking market; plans to sell Europe business (Nov 2026)
   CRI: 0.40    # profits fell ~70% from 2023 to 2025 while sales slipped ~15%; 2026 helped by ~$130M one-time tariff refunds
