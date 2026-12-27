@@ -180,6 +180,7 @@ bad_case:
   ARLP: 0.50   # coal miner (partnership): profits fell ~50% from 2023 to 2025 on ~15% lower sales; thermal coal is a shrinking market
   LZB: 0.35    # profits fell ~34% from fiscal 2023 to 2025 on ~10% lower sales; adj. profit/share -25% in the Oct 2026 quarter; home sales weakest since 2010
   KBH: 0.50    # homebuilder: profits fell ~47% from 2022 to 2025 and another 61% in the first 9 months of 2026; sales per share hide it (buybacks)
+  EGAN: 0.80   # software: guides a net loss for fiscal 2027 (Nov 5 2026) after years of profit; subscription revenue shrinking (SaaS ARR -4%)
   LULU: 0.40   # 2026 profit/share guided to ~$9.34-9.59 incl. $1.43 of one-time tariff refunds vs $13.26 in 2025 (Dec 8 2026)
 
 insiders:
